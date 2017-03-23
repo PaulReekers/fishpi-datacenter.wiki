@@ -3,7 +3,7 @@
 - RaspberryPI
 - Water temperature sensor (DS18B20)
 - Air temperature sensor (DS18B20)
-- (optional) leds or lights to trigger from monitoring-website or facebook-messenger bot.
+- (optional) leds or lights to be triggered from monitoring-website or facebook-messenger bot.
 - Some cables to hook it all together
 
 **Software you need:**
