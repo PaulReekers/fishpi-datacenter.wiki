@@ -1,4 +1,3 @@
-The FishPi Datacenter is a project about monitoring a fishtank. To create this FishPi Datacenter we use a Raspberry PI, Air and wanter temperature sensor's and a website to show this information.
 
 **Hardware you need:**
 - RaspberryPI
