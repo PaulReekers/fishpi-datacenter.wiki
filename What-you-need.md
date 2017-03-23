@@ -8,15 +8,15 @@
 
 **Software you need:**
 - Webserver with PHP and MySQL installed.
-- Laravel application (included in the codebase)
+- Laravel application (included in the repository)
     - Facebook webhook
     - Store temperature API
     - Temperature monitoring website
     - Admin-panel and login
-- RMQP server for pushing messages to the RaspberryPI (included in the codebase)
+- RMQP server for pushing messages to the RaspberryPI (included in the repository)
     - Executing commands like, turning on leds or lamps
     - Or get the current IP of the RaspberryPI
-- Python scripts (included in the codebase)
+- Python scripts (included in the repository)
     - Sending data from the RaspberryPI to the webserver
     - Connecting to the RMQP-server for running commands on the Raspberry PI
 
