@@ -16,7 +16,7 @@
 - RMQP server for pushing messages to the RaspberryPI (included in the repository)
 - Python scripts (included in the repository)
     - Sending data from the RaspberryPI to the webserver
-    - Connecting to the RMQP-server for running commands on the Raspberry PI
+    - Connecting to the RMQP-server for triggering commands on the Raspberry PI
 
 **Accounts you need or could use:**
 - Facebook page / application to setup the Facebook messenger bot
