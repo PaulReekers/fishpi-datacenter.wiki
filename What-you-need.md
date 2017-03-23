@@ -7,7 +7,7 @@
 - Some cables to hook it all together
 
 **Software you need:**
-- Webserver with PHP installed.
+- Webserver with PHP and MySQL installed.
 - Laravel application for facebook webhook, temperature API and monitoring-website (included in the codebase)
 - RMQP server for pushing messages to the RaspberryPI for executing commands like turning on leds or lamps (included in the codebase)
 - Python scripts for the RaspberryPI for sending data to the webserver (included in the codebase)
